@@ -1,0 +1,11 @@
+{
+  "type": "object",
+  "properties": {
+    "appointment_id": { "type": "string" },
+    "patient_id": { "type": "string" },
+    "department": { "type": "string" },
+    "slot": { "type": "string", "format": "date-time" },
+    "status": { "type": "string" }
+  },
+  "required": ["patient_id", "department", "slot"]
+}

@@ -1,0 +1,9 @@
+{
+  "type": "object",
+  "properties": {
+    "patient_id": { "type": "string" },
+    "name": { "type": "string" },
+    "dob": { "type": "string", "format": "date" }
+  },
+  "required": ["patient_id", "name"]
+}
